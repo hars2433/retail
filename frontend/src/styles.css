@@ -1,0 +1,63 @@
+:root {
+  --ink: #17202a;
+  --muted: #637083;
+  --line: #d8e1ea;
+  --surface: #f6f8fb;
+  --brand: #0f766e;
+  --brand-dark: #115e59;
+  --accent: #b45309;
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.navbar {
+  box-shadow: 0 1px 10px rgba(15, 23, 42, 0.08);
+}
+
+.app-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(17, 24, 39, 0.06);
+}
+
+.metric {
+  min-height: 118px;
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--brand);
+  --bs-btn-border-color: var(--brand);
+  --bs-btn-hover-bg: var(--brand-dark);
+  --bs-btn-hover-border-color: var(--brand-dark);
+}
+
+.badge-role {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.product-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 0.2rem rgba(15, 118, 110, 0.15);
+}
